@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**fathima-amla-23/fathima-amla-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👋 Hi, I'm Fathima Amla!
+💻 Aspiring Web Developer | HNDIT Student | Software Development Enthusiast
+Welcome to my GitHub profile!
+I'm an Information Technology student pursuing a Higher National Diploma in Information Technology (HNDIT) at SLIATE – ATI Kandy.
+I'm passionate about web development, software development and creating practical digital solutions. I enjoy exploring new technologies, learning programming concepts and turning ideas into functional projects.
+🚀 About Me
+🎓 Pursuing HNDIT at SLIATE – ATI Kandy
+💻 Interested in Web Development and Software Development
+📱 Exploring Mobile Application Development
+🌱 Continuously learning and improving my technical skills
+🤝 Open to IT internships, freelance projects and collaborations
+🎯 Working towards becoming a skilled developer
